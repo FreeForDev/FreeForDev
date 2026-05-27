@@ -62,3 +62,6 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 [SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
 
 [Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+
+
+- [PDF Toolbox](https://pdftoolbox-three.vercel.app) - Free browser-based PDF tools. No file uploads, no account needed. Local WebAssembly processing.
