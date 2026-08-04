@@ -62,3 +62,7 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 [SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
 
 [Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+
+# Web Data APIs
+
+[extractor.sh](https://extractor.sh) - A developer-friendly Firecrawl alternative for extracting public webpages as clean Markdown or schema-versioned JSON and searching the web, news, images, and places through an HTTP API or hosted MCP server. Includes 10 free requests per IP each day without an account and 1,000 welcome credits for new accounts, with no credit card required.
