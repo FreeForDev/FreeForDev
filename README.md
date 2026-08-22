@@ -62,3 +62,8 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 [SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
 
 [Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+
+
+# Integrated Development Environments (IDEs) & Online Compilers
+
+[A1Lab](https://a1lab.tech) - Free browser-based interactive coding platform and live compiler for Python, SQL, C++, HTML, CSS, and JavaScript.
