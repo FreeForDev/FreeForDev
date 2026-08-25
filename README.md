@@ -15,6 +15,8 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 
 [Fly.io](https://fly.io) - Deploy App Servers close to Your Users. Make your applications 80% faster by running on physical servers in cities where your users are.
 
+[Faable.com](https://faable.com) - Deploy Apps with framework auto-detection for python and node.js
+
 [GitHub Pages](https://pages.github.com) - Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.
 
 [Gitlab Pages](https://about.gitlab.com/stages-devops-lifecycle/pages) - GitLab's Pages feature allows you to create websites for your GitLab projects, groups, or user account.
