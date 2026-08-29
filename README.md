@@ -62,3 +62,8 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 [SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
 
 [Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+
+# Developer Utilities & Online Tools
+
+[Nutilz](https://nutilz.com) - 23+ free browser-based developer tools including regex tester, JSON formatter, hash generators, unit converters, and calculators. 100% free with no sign-up or credit card required.
+
