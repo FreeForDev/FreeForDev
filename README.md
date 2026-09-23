@@ -62,3 +62,7 @@ All the Assets published here are either Free with Premium Plans or Only Free.Yo
 [SourceForge](https://sourceforge.net) - Free, secure and fast downloads from the largest Open Source applications and software directory.
 
 [Gitea](https://www.gitea.com/) - Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go.
+
+# AI Developer Operations
+
+[NextReset](https://nextreset.ai/) - Free, no-card resource with source-linked public Codex reset history, official AI service incident references, and a browser-local personal timer.
